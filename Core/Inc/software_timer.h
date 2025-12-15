@@ -12,10 +12,16 @@
 #include "led_7seg.h"
 
 extern uint16_t flag_timer2;
+extern uint16_t flag_timer3;
+extern uint16_t flag_timer4;
+
+extern uint8_t system_hour;
+extern uint8_t system_minute;
+extern uint8_t system_second;
 
 void timer_init();
 void setTimer2(uint16_t duration);
-void timer_EnableDelayUs();
-void delay_us (uint16_t us);
+void setTimer3(uint16_t duration);
+void setTimer4(uint16_t duration);
 
 #endif /* INC_SOFTWARE_TIMER_H_ */

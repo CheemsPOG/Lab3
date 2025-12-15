@@ -23,4 +23,10 @@ float sensor_GetVoltage();
 float sensor_GetCurrent();
 
 float sensor_GetTemperature();
+
+float sensor_GetPower();
+
+uint8_t sensor_GetHumidity();
+
+const char *sensor_GetLightStatus();
 #endif /* INC_SENSOR_H_ */
